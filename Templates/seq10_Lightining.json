@@ -1,0 +1,6 @@
+{
+  "subfolder_filter": "02_tasks",
+  "subfolder_exclude": "bkp, fox, _backu",
+  "file_filter": "lighting",
+  "file_exclude": "preview, eye, merge"
+}

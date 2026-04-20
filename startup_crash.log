@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\render\Desktop\HYPE_GAL\run.py", line 6, in <module>
+    App.main()
+  File "C:\Users\render\Desktop\HYPE_GAL\src\main.py", line 21, in main
+    style_file = QtCore.QFile(os.path.join(os.path.dirname(__file__), "styles", "dark_theme.qss"))
+UnboundLocalError: local variable 'os' referenced before assignment
